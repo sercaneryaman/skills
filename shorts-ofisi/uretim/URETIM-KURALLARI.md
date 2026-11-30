@@ -20,3 +20,15 @@
 - Yalnızca ticari kullanıma izin veren lisanslar: CC0, kamu malı, CC BY, CC BY-SA. NC ve ND lisanslar kullanılmaz.
 - Her sesin kaynak satırı (`<id>.credit.txt`) video açıklamasına eklenir; ekrana yazılmaz.
 - Openverse'te uygun ses yoksa ya da kota doluysa earshot ile ses üretilir.
+
+## Seslendirme akışı (2026-11-30 güncel)
+- `lines.json` her satırda iki alan taşır: `tr` (altyazıda görünen, rakamlı: "13.560 kilometre") ve `say` (modele okutulan, yazıyla: "on üç bin beş yüz altmış kilometre"; "Point" yerine "Poynt", "B6" yerine "Be altı").
+- Satır başına 6 çekim: 3'ü `vc_hedef.wav`, 3'ü konuya uygun ton referansı (`ref/belgesel.wav`, `ref/heyecan.wav` vb.). Seçim: Whisper doğruluğu (en iyiye 0,04 yakın olanlar) → eşin sesine benzerlik %55 + UTMOS doğallık %45 (`sablonlar/ses/prep_voice_utmos.py`).
+- Bir kelime çekimlerin çoğunda bozuk çıkıyorsa cümle yeniden yazılır, zorlanmaz ("kontrollü olarak" → "bilerek", "Tazmanya'ya indi" → "Tazmanya'da yere indi", "üç ıssız ada" → "üç küçük, ıssız ada").
+- Whisper rakamları yazıyla okumayı düşük puanlar; doğruluk karşılaştırması satırın kendi çekimleri arasında yapılır, mutlak değere bakılmaz.
+
+## Görsel kaynaklar (2026-11-30 güncel)
+- Gerçek hayvan ve yer fotoğrafı: önce Openverse (`--commercial`), kamu malı (PDM, CC0) tercih edilir. Fotoğraf konunun kendisi değilse kartta yazılır ("fotoğraf: aynı türden bir kuş").
+- Müze görselleri: `open-museum` MCP veya Met `v1.1/search` (eski `v1/search` 2026-10-01'de kapandı).
+- Eski kitap gravürleri: BHL taramaları Internet Archive'da (`collection:biodiversity`), anahtarsız.
+- Harita: d3 + world-atlas (Natural Earth, kamu malı); rota gerçek değilse ekranda "ROTA TEMSİLİ".
