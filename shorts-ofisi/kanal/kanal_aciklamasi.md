@@ -1,16 +1,16 @@
-# ZihinLab — kanal açıklaması
+# Kainatname — kanal açıklaması
 
-ZihinLab'e hoş geldin.
+Kainatname'ye hoş geldin.
 
-Tarihin unutulmuş anları, uzayın sırları, bilimin şaşırtan gerçekleri, doğanın tuhaflıkları, sanatın ve insan zihninin bilinmeyen yönleri burada kısa ve öz anlatılıyor.
+Kainatın her köşesinden bir sayfa: gökyüzünün sırları, tarihin unutulmuş anları, bilimin şaşırtan gerçekleri, doğanın tuhaflıkları, sanatın ve insan zihninin bilinmeyen yönleri.
 
-Her video bir dakikadan kısa. Her bilgi kaynağıyla kontrol ediliyor. Kaynaklar her videonun açıklamasında yer alıyor.
+Her video bir dakikadan kısa. Her bilgi güvenilir kaynaklarla kontrol ediliyor. Kaynaklar her videonun açıklamasında yer alıyor.
 
-Konular: tarih, bilim, uzay ve astronomi, doğa ve hayvanlar, sanat, psikoloji, mitoloji, yemek bilimi, teknoloji ve coğrafya.
+Konular: uzay ve astronomi, tarih, bilim, doğa ve hayvanlar, sanat, psikoloji, mitoloji, teknoloji ve coğrafya.
 
 Merak et • Keşfet • Öğren
 
-Yeni videolar için abone ol, bildirimleri aç.
+Kainatın yeni sayfaları için abone ol, bildirimleri aç.
 
 ## Anahtar kelimeler
-ZihinLab, bilgi, ilginç bilgiler, bilim, tarih, uzay, astronomi, doğa, sanat, psikoloji, mitoloji, belgesel, shorts, kısa belgesel, merak, keşif
+Kainatname, kainat, evren, bilgi, ilginç bilgiler, bilim, tarih, uzay, astronomi, doğa, sanat, psikoloji, mitoloji, belgesel, shorts, kısa belgesel, merak, keşif

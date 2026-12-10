@@ -74,3 +74,14 @@ Dil: Kısa cümle (4–12 kelime), etken çatı, şimdiki ya da geniş zaman ter
 
 ## Ekranda kaynak yazısı yok (kesin kural, 2026-12-09)
 - Videoların üzerine hiçbir kaynak, fotoğrafçı, lisans, "Gerçek fotoğraf: …" ya da "Temsili görsel" yazısı eklenmez. Bütün atıflar yalnızca YouTube açıklamasına yazılır.
+
+## Kanal adı ve bitiş kartı (2026-12-10)
+- Kanalın adı **Kainatname** (@kainatname). Eski ad ZihinLab artık kullanılmaz.
+- Her videonun sonunda bitiş kartı: "Kainatname" yazısı, beyaz BEĞEN ve kırmızı ABONE OL butonları. Kart son cümleden 0,3 sn sonra açılır, butonlar +1,6 ve +2,4 sn'de nabız atar.
+- Kanal açıklaması: `kanal/kanal_aciklamasi.md`.
+
+## Fon müziği (2026-12-10)
+- Konuya uygun gerçek kayıt seçilir (Mısır konusu için Mısır ezgisi gibi). Eklemeden önce adaylar kullanıcıya dinletilir, onay alınır.
+- Müzik sesin 19 dB altında, 120 Hz–7 kHz bandında; konuşmada ayrıca kısılır. Arka planda rahatsız etmemeli.
+- Kaynaklar: incompetech.com (Kevin MacLeod, CC BY 4.0, künye açıklamaya), Mixkit (künye gerekmez). ccMixter'ın çoğu NC lisanslı, kullanılmaz. Freesound bu ortamdan 403 veriyor.
+- Künye ekranda değil, yalnızca YouTube açıklamasında.
