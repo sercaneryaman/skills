@@ -32,3 +32,45 @@
 - Müze görselleri: `open-museum` MCP veya Met `v1.1/search` (eski `v1/search` 2026-10-01'de kapandı).
 - Eski kitap gravürleri: BHL taramaları Internet Archive'da (`collection:biodiversity`), anahtarsız.
 - Harita: d3 + world-atlas (Natural Earth, kamu malı); rota gerçek değilse ekranda "ROTA TEMSİLİ".
+
+## Freesound (2026-11-30)
+- API: `https://freesound.org/apiv2/search/text/?query=...&filter=license:"Creative Commons 0"&fields=id,name,license,username,duration,previews`. Anahtar ortamın Network secrets kaydında; proxy ekler, koda yazma.
+- Önizleme indirme (`cdn.freesound.org/previews/...-hq.mp3`) `Referer: https://freesound.org/` başlığı ister; yoksa 403.
+- Yeni kaydedilen anahtar ilk dakikalarda ara sıra 403 verebilir; bir dakika bekle, tekrar dene.
+- Lisans: CC0 tercih. CC BY ise açıklamaya "ses adı — kullanıcı (Freesound), lisans" yaz.
+
+## Pixabay (2026-11-30)
+- Anahtar `PIXABAY_API_KEY` ortam değişkeninde; koda yazma, sohbete basma.
+- Foto: `https://pixabay.com/api/?key=$PIXABAY_API_KEY&q=...&image_type=photo&orientation=vertical&safesearch=true`
+- Video: `https://pixabay.com/api/videos/?key=$PIXABAY_API_KEY&q=...`
+- Pixabay lisansı: ücretsiz ticari kullanım, atıf zorunlu değil; yine de açıklamaya "Görsel: kullanıcı / Pixabay" yaz. Tanınır kişi/marka içeren görselleri kullanma.
+- Hotlink yok: dosyayı indir, projeye koy.
+
+## Seslendirme metni dil yapısı (2026-12-08, viral bilgi Shorts analizi)
+İncelenen: Zack D. Films (How Stitches Work 255M, McFlurry Spoon 167M, Ancient Armor 157M), Kurzgesagt (Kitchen Antimatter, Coin-Sized Black Hole), Veritasium (Green Rope 52M, Black Holes 33M) dökümleri.
+Kanalımızın kuralı: hitap, soru, alıntı, diyalog yok. Global videolardaki "you" yerine genel özne kullanılır ("insan", "bir usta", "çoğu kişi").
+1. Giriş (0–4 sn) — dört kalıptan biri, giriş cümlesi yok ("bugün", "merhaba" yok):
+   a. Beklentiyi kıran iddia: "Mutfaktaki bir şey her saat antimadde yayar."
+   b. Yaygın inanç + düzeltme: "Çoğu kişi X sanır. Ama..."
+   c. Senaryo: "Bir madeni para büyüklüğünde kara delik ortaya çıksaydı..."
+   d. Doğrudan süreç: "Dikiş atıldığında doktor..."
+2. Bağlam (1–2 cümle): Kancayı anlamak için gereken en az bilgi. Hemen sonra.
+3. Kırılma: "Ama", "Oysa", "Bunun yerine" ile beklentinin tersi. Videonun asıl bilgisi burada.
+4. Kanıt: Somut sayı ve görülebilir ayrıntı (360 miligram, 75 dakikada bir, gram başına 25 milyar dolar).
+5. Tırmanma: "Üstelik", "Sonra", "Bu yetmezmiş gibi" ile sonuç büyür.
+6. Kapanış: Uzun özet ve veda yok. Son cümle kancaya döner ya da kuru bir espriyle biter (döngü).
+Dil: Kısa cümle (4–12 kelime), etken çatı, şimdiki ya da geniş zaman tercih, tek cümlede tek bilgi, teknik terim hemen açıklanır. Süre 40–60 sn, 90–140 kelime.
+
+### Türkiye'deki viral bilgi Shorts'larından eklenenler (2026-12-08)
+İncelenen: Evrim Ağacı (İnsan bebekleri neden aciz 5,3M; Pil yutarsanız 3,8M; 1 kilo demir 3,6M; Türkiye'nin adı 3,5M), Barış Özcan (InSight'ın son nefesi 7,3M), "Tarihin en kısa savaşı", "Uluburun: bisküvi sandı", "Kleopatra piramidi gördüğünde" dökümleri.
+1. Zaman-yer açılışı (ad cümlesi): "1982. Kaş açıkları." / "Yıl 1896. Zanzibar." Tarih ve hikâye videolarında kancadan hemen sonra sahneyi kurar.
+2. Hikâyede geniş zaman: "Süngerci plakaları görür ve kaptanına anlatır." Olay canlı ve yakın hissedilir.
+3. Doğrulayan kısa cümle: Şaşırtıcı iddiadan sonra "Şaka değil." gibi 2-3 kelimelik onay.
+4. Türkçeye özgü bağlaçlar: "Yani" (sonucu açar), "İşte" (asıl cevabı verir), "Üstelik / Bu da yetmezmiş gibi" (tırmanma), "Ama asıl sürpriz..." (en iyi bilgi sona yakın saklanır).
+5. Türkiye bağlantısı: Konunun Türkiye'yle ilgisi varsa sona yakın verilir ("Bugün bu mühür Mısır'da değil, Bodrum'da."). Güçlü bir kapanış olur.
+6. Ölçekli karşılaştırma: "Kleopatra piramide, bizim Kleopatra'ya baktığımızdan daha uzaktan baktı." Rakamlar somut ve kıyaslı verilir.
+7. Kapanış: Tek cümlelik özdeyiş ya da benzersizlik vurgusu ("...bilinen tek mührü olarak.", "Basit ama etkili.").
+8. Kullanmadıklarımız: "Yorumlara yaz", "öyle değil mi?", anlatıcının kendini gösterdiği şakalar ve alıntılı diyalog. Kanal kuralı: hitap, soru ve diyalog yok.
+
+## Ekranda kaynak yazısı yok (kesin kural, 2026-12-09)
+- Videoların üzerine hiçbir kaynak, fotoğrafçı, lisans, "Gerçek fotoğraf: …" ya da "Temsili görsel" yazısı eklenmez. Bütün atıflar yalnızca YouTube açıklamasına yazılır.

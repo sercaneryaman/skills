@@ -13,6 +13,7 @@ Kategori kapanışları: kurbağa (4) döngüyle biter; kuş (5) skor tablosunda
 - **YouTube başlığı (TR):** Kalbi duran kurbağa baharda yeniden atıyor (42 karakter)
 - **Açıklama (TR):** Orman kurbağası kışın vücut suyunun yaklaşık üçte ikisi buza dönerken kalbi durur; bahar gelince çözülür ve kalp yeniden atar. Karaciğerin ürettiği glikoz antifriz gibi çalışır. Kalbi neyin yeniden başlattığı hâlâ tam bilinmiyor. Görseller yapay zekâ ile üretilmiş illüstrasyondur.
   - Kaynaklar: PBS NOVA (Costanzo) https://www.pbs.org/wgbh/nova/article/costanzo-cryobiology/ ; ABD Ulusal Park Servisi https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm ; Nature haberi https://www.nature.com/articles/laban.399 ; Miami Üniv. https://www.miamioh.edu/news/top-stories/2013/08/frog.html
+  - Görseller: Kar kristalleri: Wilson Bentley, 1902 (kamu malı). Orman kurbağası fotoğrafı: USGS (kamu malı). Yayılış haritası: USGS / Craig Pemberton, CC BY-SA 3.0. Kurbağa çizimi ve animasyonlar özgündür.
   - #kurbağa #doğa #hayvanlar #bilim #shorts
 - **Kapak karesi metni:** Kalbi durdu, yeniden attı
 - **Kanca (0-2 sn):** Ekran: siyah zemin, yeşil kalp monitörü çizgisi atıyor; üstüne buz kristalleri büyüyüp camı kaplıyor. İlk İngilizce cümle (4 kelime): "This frog's heart stops." İlk altyazı: "Bu kurbağanın kalbi duruyor."

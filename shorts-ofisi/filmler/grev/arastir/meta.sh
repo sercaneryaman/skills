@@ -1,0 +1,1 @@
+for id in "$@"; do curl -s "https://collectionapi.metmuseum.org/public/collection/v1/objects/$id" | jq -r '"\(.objectID)\t\(.isPublicDomain)\t\(.title|.[0:70])\t\(.objectDate)\t\(.primaryImage!="")"'; done
