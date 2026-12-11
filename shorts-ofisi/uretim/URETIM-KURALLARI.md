@@ -85,3 +85,10 @@ Dil: Kısa cümle (4–12 kelime), etken çatı, şimdiki ya da geniş zaman ter
 - Müzik sesin 19 dB altında, 120 Hz–7 kHz bandında; konuşmada ayrıca kısılır. Arka planda rahatsız etmemeli.
 - Kaynaklar: incompetech.com (Kevin MacLeod, CC BY 4.0, künye açıklamaya), Mixkit (künye gerekmez). ccMixter'ın çoğu NC lisanslı, kullanılmaz. Freesound bu ortamdan 403 veriyor.
 - Künye ekranda değil, yalnızca YouTube açıklamasında.
+
+## Uzay görselleri: ESA, ESA/Hubble, ESA/Webb (2026-12-11)
+- Ağ izni var: `www.esa.int`, `esahubble.org`, `cdn.esahubble.org`, `esawebb.org`, `cdn.esawebb.org`.
+- ESA/Hubble ve ESA/Webb görselleri CC BY 4.0. Kredi açıklamada: "ESA/Hubble & NASA" ya da "ESA/Webb, NASA & CSA" ve görsel sayfasındaki adlar.
+- esa.int görsellerinin çoğu CC BY-SA 3.0 IGO. Her görselin sayfasındaki lisans satırı okunur; "ESA standard licence" yazanlar kullanılmaz.
+- Dikey hazır boy: `https://cdn.esahubble.org/archives/images/wallpaper_mobile_uhd/<kimlik>.jpg` (Webb için cdn.esawebb.org aynı yol). Yatay büyük boy: `.../large/<kimlik>.jpg`.
+- Kimlik görsel sayfasının adresinde: `esahubble.org/images/heic1501a/` için `heic1501a`.
