@@ -1,0 +1,106 @@
+---
+name: video-kurallari
+description: Video Kuralları — kullanıcının her video üretiminde kesin uygulanacak kalite kuralları. Herhangi bir video, Shorts, Reels, animasyon, çizim, altyazı, seslendirme, kurgu, müzik veya render işine başlarken, video bitmiş sayılmadan önce ve kullanıcı "paylaşmadan önce ne yapmalıyım", "yayın öncesi adımlar" diye sorduğunda MUTLAKA yükle ve uygula. Kainatname ve diğer kanalların tüm videoları için geçerlidir.
+---
+
+# Video Kuralları
+
+Bu kurallar kullanıcının koyduğu kesin kurallardır. Her yeni video üretiminde
+baştan sona uygulanır. Başka bir skill (caption-styles, video-sound,
+code-3d-explainer, lemo-opuscar vb.) bunlarla çelişirse bu kurallar kazanır.
+Bir kural uygulanamıyorsa video teslim edilmez; engel kullanıcıya açıkça söylenir.
+
+## Kurallar (kullanıcının sözleriyle)
+
+1. Animasyonlar gerçeğe en yakın ve en kaliteli olacak şekilde oluşturulacak.
+2. Çizimler gerçeğe en yakın ve en kaliteli olacak şekilde oluşturulacak.
+3. Altyazılarda arka fon karanlığı olmayacak.
+4. Altyazılar oluşturulan animasyon ve çizimlerin üzerini çok fazla kaplamayacak.
+5. Animasyon, çizim ve resimler üzerindeki yazılar belirgin, hatasız ve göze hoş gelecek en kaliteli şekilde yapılacak.
+6. Yapılan animasyonlar ve çizimlerde şekil bozuklukları, görsel kaymalar ve uyumsuzluklar olmayacak.
+7. Konuya uygun en güzel ve en kaliteli fotoğraflar ve resimler bulunup eklenecek.
+8. Seslendirme hızı iyi ayarlanacak ve altyazıyla en iyi şekilde uyumlu olacak.
+9. Seslendirmede patlamalar ve kirli sesler temizlenecek ve en temiz ses eklenecek.
+10. Seslendirmedeki geçişlerde kesilme olmayacak.
+11. Her cümle ve kelime en anlaşılır ve duyulacak şekilde yerleştirilecek.
+12. Animasyonlarda ve çizimlerdeki her bir parça gerçeğe en yakın şekilde tasarlanıp yerleştirilecek.
+13. Arka planda çalacak müzik ya da sesler konuya en uygun kaliteli şekilde ayarlanacak.
+14. Her videoda aynı altyazı stilleri kullanılmamaya çalışılacak; videoya uygun yazı stilleri seçilecek.
+15. Video süresi verilen metnin uzunluğuna göre belirlenecek.
+16. İstendiğinde, videoyu paylaşmadan önce yapılacak adımlar belirtilecek.
+
+## Nasıl uygulanır
+
+### Görsel (kural 1, 2, 6, 12)
+- Gerçek oranlar: insan vücudu, organlar, nesneler gerçek ölçülerine göre kurulur.
+  Kaynak ölçüyü (atlas, ders kitabı, ansiklopedi) not et; göz kararı oran yok.
+- Malzeme gerçekçi olsun: doku, ışık, gölge, ıslaklık/parlaklık konuya uygun.
+  Düz renk, plastik görünüm, oyuncak görünümü kabul edilmez.
+- Bozulma taraması her render sonrası zorunlu:
+  - kare farkı taraması (ffmpeg `tblend=difference` + `signalstats`): sıçramalar
+    yalnız sahne geçişlerinde olmalı; başka yerdeki sıçramanın kaynağı bulunup düzeltilir;
+  - kontakt sayfası (en az 24 kare) ve geçiş anlarının yakın kareleri Read ile incelenir;
+  - kırık geometri, ters yüz (içi dışa dönük model), kıvrım/kırışık, titreme,
+    pop, kayma, çakışan nesne aranır.
+- Bir parça hatalıysa yalnız o sahne değil, aynı hata sınıfı tüm videoda düzeltilir.
+
+### Yazı ve altyazı (kural 3, 4, 5, 14)
+- Altyazıda kutu, bant, gölge-perde, karartma yok. Okunurluk kontur (outline)
+  ve hafif yumuşak gölgeyle sağlanır.
+- Altyazı tek sabit bantta durur (dikey 1080×1920 için y≈1390–1530), en fazla
+  2 satır; animasyonun ana öğesinin üstüne binmez.
+- Platform güvenli alanları: sağ kenar düğmeleri (x>960, y 1000–1650) ve alt
+  bölge (y>1650) boş kalır.
+- Ekran yazıları: tek başlık yuvası, ölçüye sığdırma, çakışma yok, TDK'ya uygun
+  Türkçe (ğ, ş, ı, İ, ç, ö, ü doğru), yazım hatası yok. Kalite kontrolde her
+  yazı karesi tek tek okunur.
+- Her video bir önceki videodan farklı altyazı stili kullanır (font, renk vurgusu,
+  kelime animasyonu). Önceki videonun stilini kontrol et, `caption-styles`
+  skill'inden konuya uyanı seç.
+
+### Görseller (kural 7)
+- Konuya en uygun, yüksek çözünürlüklü, lisansı temiz gerçek fotoğraf ve
+  görüntüler (openverse, video-asset-sources, müze/NASA/Wikimedia kaynakları).
+- Düşük çözünürlüklü, filigranlı, alakasız veya yapay görünen görsel kullanılmaz.
+- Emeği/kaynağı yalnız video açıklamasına yazılır, ekrana değil.
+
+### Ses (kural 8, 9, 10, 11, 13)
+- Seslendirme `seslendirme-temizle` ile temizlenir: patlama (p/b/t), tıslama,
+  ağız sesi, uğultu giderilir.
+- Kesimler kelime sınırında ve kısa çapraz geçişle (fade) yapılır; cümle ortası
+  kesik, nefes yarısı, ani sessizlik olmaz.
+- Hız: anlaşılır doğal tempo; gerekiyorsa cümle arası boşluklar ayarlanır,
+  ses perdesi bozulmaz.
+- Altyazı kelime zaman damgalarına (whisper/stable-ts) göre senkronlanır.
+- Müzik konuya uygun, lisanslı; konuşma altında duck edilir, konuşmayı bastırmaz.
+- Ölçüm zorunlu (earshot `measure` veya ffmpeg ebur128): hedef yaklaşık −14 LUFS,
+  tepe ≤ −1 dBTP. Sese "dinledim" denmez; yalnız ölçüm sonucu raporlanır.
+
+### Süre (kural 15)
+- Süre metnin doğal okunma süresine göre belirlenir; gereksiz uzatma veya
+  sıkıştırma yapılmaz.
+
+## Teslimden önce kontrol listesi
+
+Hepsi geçmeden video teslim edilmez:
+- [ ] Kare farkı taraması temiz (sıçramalar yalnız sahne geçişlerinde)
+- [ ] Kontakt sayfası ve geçiş kareleri incelendi; bozulma/kayma yok
+- [ ] Her ekran yazısı ve altyazı okundu; yazım ve Türkçe doğru
+- [ ] Altyazıda karartma yok, ana görseli kapatmıyor, güvenli alanda
+- [ ] Altyazı stili önceki videodan farklı
+- [ ] Ses temiz, kesik yok; LUFS ve tepe ölçüldü
+- [ ] Görsellerin lisansı ve kaynakları açıklama dosyasında
+
+## Paylaşmadan önce yapılacak adımlar (kural 16)
+
+Kullanıcı sorduğunda bu adımları sırayla ver:
+1. Videoyu baştan sona telefonda izle: ses, altyazı ve görüntü senkronu.
+2. Başlığı, açıklamayı ve etiketleri hazırla; kaynak ve lisans satırlarını açıklamaya ekle.
+3. Kapak karesini (thumbnail) seç veya hazırla.
+4. YouTube Shorts için: dikey 9:16, 60 saniyeyi aşıyorsa 3 dakika sınırını kontrol et.
+5. Gerekiyorsa yapay içerik (AI) açıklama kutusunu işaretle.
+6. Telif/Content ID riski için müziğin lisansını tekrar kontrol et.
+7. Önce "Liste dışı" olarak yükleyip kontrol et, sonra herkese açık yap.
+8. Yayın saatini kitlenin aktif olduğu saate göre planla.
+
+Kullanıcı onayı olmadan hiçbir platforma yükleme yapılmaz.
