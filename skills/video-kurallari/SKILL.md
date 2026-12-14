@@ -47,9 +47,9 @@ Her video işine başlarken o dosyayı da oku.
 - Seslendirme akışı: satır başına çoklu çekim; Whisper doğruluğu, hedef sese
   benzerlik ve doğallık puanıyla en iyisi seçilir. Altyazı metni (`tr`) rakamlı,
   okutulan metin (`say`) yazıyla.
-- Fon müziği konuya uygun gerçek kayıt; adaylar eklenmeden önce kullanıcıya
-  sunulur ve onay alınır. Müzik konuşmanın yaklaşık 19 dB altında, konuşmada
-  ayrıca kısılır.
+- Fon müziği konuya en uygun, kaliteli, lisansı temiz gerçek kayıt; en uygunu
+  seçilip doğrudan eklenir, kullanıcı onayı beklenmez (kullanıcı kararı
+  2026-12-14). Müzik konuşmanın yaklaşık 19 dB altında, konuşmada ayrıca kısılır.
 - Kanal adı Kainatname (@kainatname). Her video bitiş kartıyla biter: "Kainatname"
   yazısı, beyaz BEĞEN ve kırmızı ABONE OL düğmesi; kart son cümleden 0,3 sn sonra.
 

@@ -81,7 +81,7 @@ Dil: Kısa cümle (4–12 kelime), etken çatı, şimdiki ya da geniş zaman ter
 - Kanal açıklaması: `kanal/kanal_aciklamasi.md`.
 
 ## Fon müziği (2026-12-10)
-- Konuya uygun gerçek kayıt seçilir (Mısır konusu için Mısır ezgisi gibi). Eklemeden önce adaylar kullanıcıya dinletilir, onay alınır.
+- Konuya uygun gerçek kayıt seçilir (Mısır konusu için Mısır ezgisi gibi). En uygun olan seçilip doğrudan eklenir; kullanıcı onayı beklenmez (2026-12-14).
 - Müzik sesin 19 dB altında, 120 Hz–7 kHz bandında; konuşmada ayrıca kısılır. Arka planda rahatsız etmemeli.
 - Kaynaklar: incompetech.com (Kevin MacLeod, CC BY 4.0, künye açıklamaya), Mixkit (künye gerekmez). ccMixter'ın çoğu NC lisanslı, kullanılmaz. Freesound bu ortamdan 403 veriyor.
 - Künye ekranda değil, yalnızca YouTube açıklamasında.
