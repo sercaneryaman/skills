@@ -29,6 +29,43 @@ Bir kural uygulanamıyorsa video teslim edilmez; engel kullanıcıya açıkça s
 15. Video süresi verilen metnin uzunluğuna göre belirlenecek.
 16. İstendiğinde, videoyu paylaşmadan önce yapılacak adımlar belirtilecek.
 
+## Üretim kuralları (2026-11-27'den beri, kesin)
+
+Ayrıntılar, kaynak adresleri ve lisans notları: `references/uretim-kurallari.md`.
+Her video işine başlarken o dosyayı da oku.
+
+- Ekranda hiçbir kaynak, fotoğrafçı, lisans, "gerçek fotoğraf" ya da
+  "temsili görsel" yazısı olmaz. Bütün atıflar yalnız YouTube açıklamasına yazılır.
+- Görseller yalnız kamu malı veya açık lisanslı (CC0, PD, CC BY, CC BY-SA).
+  Lisans kaynağın kendi sayfasından doğrulanır. Telifli belgesel klibi ve yapay
+  zekâyla gerçek gibi gösterilen hayvan kullanılmaz. Tanınır kişi/marka yok.
+- Ses efekti ve müzik yalnız ticari kullanıma izinli lisansla; NC ve ND yasak.
+- Türkçe TDK Yazım Kılavuzu'na göre; devrik cümle yok; yabancı terim TDK
+  biçimiyle. Zor okunan kelime çıkarsa cümle yeniden kurulur, zorlanmaz.
+- Seslendirme metni: hitap, soru, alıntı ve diyalog yok. Yapı: kanca → bağlam →
+  kırılma → kanıt → tırmanma → kısa kapanış. Cümleler 4–12 kelime.
+- Seslendirme akışı: satır başına çoklu çekim; Whisper doğruluğu, hedef sese
+  benzerlik ve doğallık puanıyla en iyisi seçilir. Altyazı metni (`tr`) rakamlı,
+  okutulan metin (`say`) yazıyla.
+- Fon müziği konuya uygun gerçek kayıt; adaylar eklenmeden önce kullanıcıya
+  sunulur ve onay alınır. Müzik konuşmanın yaklaşık 19 dB altında, konuşmada
+  ayrıca kısılır.
+- Kanal adı Kainatname (@kainatname). Her video bitiş kartıyla biter: "Kainatname"
+  yazısı, beyaz BEĞEN ve kırmızı ABONE OL düğmesi; kart son cümleden 0,3 sn sonra.
+
+## Genel kurallar (kesin)
+
+- Kullanıcıyla Türkçe ve kısa konuşulur.
+- Seslendirme kayıtları (kullanıcının ailesinin gerçek sesi) açık repolara ve
+  dış servislere (Adobe Enhance dahil) açık izin olmadan gönderilmez; yalnız
+  kullanıcının özel ses reposunda tutulur.
+- Kullanıcı onayı olmadan YouTube'a veya başka bir platforma yükleme yapılmaz.
+- Gizli anahtarlar (ör. `PIXABAY_API_KEY`) koda ve sohbete yazılmaz; kullanıcının
+  kişisel bilgileri dış servislere gönderilmez.
+- Push yalnız kullanıcının belirlediği çalışma dalına yapılır.
+- Ses "dinlendi" denmez; yalnız ölçüm sonuçları bildirilir.
+- Cloudflare veya bot korumasını aşma, kullanıcı ajanı taklidi yapılmaz.
+
 ## Nasıl uygulanır
 
 ### Görsel (kural 1, 2, 6, 12)
