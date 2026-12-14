@@ -42,11 +42,15 @@ Her video işine başlarken o dosyayı da oku.
 - Ses efekti ve müzik yalnız ticari kullanıma izinli lisansla; NC ve ND yasak.
 - Türkçe TDK Yazım Kılavuzu'na göre; devrik cümle yok; yabancı terim TDK
   biçimiyle. Zor okunan kelime çıkarsa cümle yeniden kurulur, zorlanmaz.
-- Seslendirme metni: hitap, soru, alıntı ve diyalog yok. Yapı: kanca → bağlam →
-  kırılma → kanıt → tırmanma → kısa kapanış. Cümleler 4–12 kelime.
-- Seslendirme akışı: satır başına çoklu çekim; Whisper doğruluğu, hedef sese
-  benzerlik ve doğallık puanıyla en iyisi seçilir. Altyazı metni (`tr`) rakamlı,
-  okutulan metin (`say`) yazıyla.
+- Kullanıcının verdiği seslendirme metni ve kaydı olduğu gibi kullanılır; metnin
+  yapısı ve kelimeleri değiştirilmez.
+- Metin yapısı yalnız metni Claude yazdığında ya da kullanıcı düzeltme istediğinde
+  geçerli: hitap, soru, alıntı ve diyalog yok; yapı kanca → bağlam → kırılma →
+  kanıt → tırmanma → kısa kapanış; cümleler 4–12 kelime.
+- Çoklu çekim akışı yalnız ses yapay olarak üretildiğinde geçerli: satır başına
+  çoklu çekim; Whisper doğruluğu, hedef sese benzerlik ve doğallık puanıyla en
+  iyisi seçilir; okutulan metin (`say`) yazıyla. Gerçek kayıtta uygulanmaz.
+- Altyazı metni rakamlı yazılır (`13.560 kilometre`).
 - Fon müziği konuya en uygun, kaliteli, lisansı temiz gerçek kayıt; en uygunu
   seçilip doğrudan eklenir, kullanıcı onayı beklenmez (kullanıcı kararı
   2026-12-14). Müzik konuşmanın yaklaşık 19 dB altında, konuşmada ayrıca kısılır.

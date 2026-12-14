@@ -22,6 +22,7 @@
 - Openverse'te uygun ses yoksa ya da kota doluysa earshot ile ses üretilir.
 
 ## Seslendirme akışı (2026-11-30 güncel)
+> Kapsam (2026-12-14): Yalnız ses yapay olarak üretildiğinde geçerli. Kullanıcının verdiği gerçek kayıtta uygulanmaz.
 - `lines.json` her satırda iki alan taşır: `tr` (altyazıda görünen, rakamlı: "13.560 kilometre") ve `say` (modele okutulan, yazıyla: "on üç bin beş yüz altmış kilometre"; "Point" yerine "Poynt", "B6" yerine "Be altı").
 - Satır başına 6 çekim: 3'ü `vc_hedef.wav`, 3'ü konuya uygun ton referansı (`ref/belgesel.wav`, `ref/heyecan.wav` vb.). Seçim: Whisper doğruluğu (en iyiye 0,04 yakın olanlar) → hedef sese benzerlik %55 + UTMOS doğallık %45 (`sablonlar/ses/prep_voice_utmos.py`).
 - Bir kelime çekimlerin çoğunda bozuk çıkıyorsa cümle yeniden yazılır, zorlanmaz ("kontrollü olarak" → "bilerek", "Tazmanya'ya indi" → "Tazmanya'da yere indi", "üç ıssız ada" → "üç küçük, ıssız ada").
@@ -47,6 +48,7 @@
 - Hotlink yok: dosyayı indir, projeye koy.
 
 ## Seslendirme metni dil yapısı (2026-12-08, viral bilgi Shorts analizi)
+> Kapsam (2026-12-14): Yalnız metni Claude yazdığında ya da kullanıcı düzeltme istediğinde geçerli. Kullanıcının verdiği metin olduğu gibi kullanılır.
 İncelenen: Zack D. Films (How Stitches Work 255M, McFlurry Spoon 167M, Ancient Armor 157M), Kurzgesagt (Kitchen Antimatter, Coin-Sized Black Hole), Veritasium (Green Rope 52M, Black Holes 33M) dökümleri.
 Kanalımızın kuralı: hitap, soru, alıntı, diyalog yok. Global videolardaki "you" yerine genel özne kullanılır ("insan", "bir usta", "çoğu kişi").
 1. Giriş (0–4 sn) — dört kalıptan biri, giriş cümlesi yok ("bugün", "merhaba" yok):
