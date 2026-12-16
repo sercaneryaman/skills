@@ -25,7 +25,7 @@ Bir kural uygulanamıyorsa video teslim edilmez; engel kullanıcıya açıkça s
 11. Her cümle ve kelime en anlaşılır ve duyulacak şekilde yerleştirilecek.
 12. Animasyonlarda ve çizimlerdeki her bir parça gerçeğe en yakın şekilde tasarlanıp yerleştirilecek.
 13. Arka planda çalacak müzik ya da sesler konuya en uygun kaliteli şekilde ayarlanacak.
-14. Her videoda aynı altyazı stilleri kullanılmamaya çalışılacak; videoya uygun yazı stilleri seçilecek.
+14. (Kaldırıldı — kullanıcı kararı, 2026-12-16. Uygulanmaz.)
 15. Video süresi verilen metnin uzunluğuna göre belirlenecek.
 16. İstendiğinde, videoyu paylaşmadan önce yapılacak adımlar belirtilecek.
 
@@ -85,7 +85,7 @@ Her video işine başlarken o dosyayı da oku.
     pop, kayma, çakışan nesne aranır.
 - Bir parça hatalıysa yalnız o sahne değil, aynı hata sınıfı tüm videoda düzeltilir.
 
-### Yazı ve altyazı (kural 3, 4, 5, 14)
+### Yazı ve altyazı (kural 3, 4, 5)
 - Altyazıda kutu, bant, gölge-perde, karartma yok. Okunurluk kontur (outline)
   ve hafif yumuşak gölgeyle sağlanır.
 - Altyazı tek sabit bantta durur (dikey 1080×1920 için y≈1390–1530), en fazla
@@ -95,9 +95,6 @@ Her video işine başlarken o dosyayı da oku.
 - Ekran yazıları: tek başlık yuvası, ölçüye sığdırma, çakışma yok, TDK'ya uygun
   Türkçe (ğ, ş, ı, İ, ç, ö, ü doğru), yazım hatası yok. Kalite kontrolde her
   yazı karesi tek tek okunur.
-- Her video bir önceki videodan farklı altyazı stili kullanır (font, renk vurgusu,
-  kelime animasyonu). Önceki videonun stilini kontrol et, `caption-styles`
-  skill'inden konuya uyanı seç.
 
 ### Görseller (kural 7)
 - Konuya en uygun, yüksek çözünürlüklü, lisansı temiz gerçek fotoğraf ve
@@ -128,7 +125,6 @@ Hepsi geçmeden video teslim edilmez:
 - [ ] Kontakt sayfası ve geçiş kareleri incelendi; bozulma/kayma yok
 - [ ] Her ekran yazısı ve altyazı okundu; yazım ve Türkçe doğru
 - [ ] Altyazıda karartma yok, ana görseli kapatmıyor, güvenli alanda
-- [ ] Altyazı stili önceki videodan farklı
 - [ ] Ses temiz, kesik yok; LUFS ve tepe ölçüldü
 - [ ] Görsellerin lisansı ve kaynakları açıklama dosyasında
 
