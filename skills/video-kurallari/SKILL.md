@@ -57,6 +57,32 @@ Her video işine başlarken o dosyayı da oku.
 - Kanal adı Kainatname (@kainatname). Her video bitiş kartıyla biter: "Kainatname"
   yazısı, beyaz BEĞEN ve kırmızı ABONE OL düğmesi; kart son cümleden 0,3 sn sonra.
 
+## Üretim düzeni (kullanıcı kararı 2026-12-22, kesin)
+
+Kullanıcı konu, metin ve kaydı verir; Claude soru sormadan bitmiş videoyu ve
+paylaşım paketini gönderir. Ara onay ve stil karesi yok.
+
+- Öncelik denge: iyi kalite, makul süre. Hedef teslim süresi 1 saat. Kalite
+  yetmezse süre aşılır; kusurlu video gönderilmez.
+- Görsel ağırlık düz 2D motion graphic: vektör şekiller, ikonlar, haritalar,
+  sayı ve ölçek animasyonları. Gerçek fotoğraf yalnız gerektiğinde (tarihi olay,
+  gerçek yer, NASA görüntüsü).
+- Yapay zekâ görüntü üreteciyle stilize illüstrasyon serbest. Gerçek gibi görünen
+  insan ve hayvan yine yasak. Kullanıldığında paylaşım paketinde YouTube "Yapay
+  içerik" ayarı için not düşülür.
+- Renk paleti ve yazı tipi her videoda konuya göre seçilir; sabit kanal kimliği yok.
+- Geçiş ve vurgularda müziğin altında hafif ses efekti (whoosh, pop, tık);
+  lisans ticari kullanıma izinli.
+- Hareketler seslendirmedeki kelimeye oturur.
+- Akış: ses (temizlik, kesim, kelime zamanları) → sahne planı (cümle başına
+  sahne) → görseller → kurgu (efekt, müzik, altyazı, bitiş kartı) → kalite
+  kontrolü → teslim.
+- Hız için yeniden kullanılabilir motion graphic sahne kütüphanesi kurulur ve
+  büyütülür: sayaç, harita, zaman çizelgesi, karşılaştırma çubuğu, ölçek kıyası,
+  ikon girişi.
+- Teslim: MP4 + paylaşım paketi (başlık, açıklama, etiketler, sabit yorum,
+  yayın saati), kopyala-yapıştır hazır.
+
 ## Genel kurallar (kesin)
 
 - Kullanıcıyla Türkçe ve kısa konuşulur.
