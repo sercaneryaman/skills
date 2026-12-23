@@ -3,7 +3,7 @@
 set -euo pipefail
 C=${SESLENDIRME_CACHE:-$HOME/.cache/seslendirme-temizle}; mkdir -p "$C"; cd "$C"
 [ -x venv/bin/python ] || python3 -m venv --system-site-packages venv
-venv/bin/pip install -q "numpy>=2,<2.3" matplotlib celluloid ptflops resampy tabulate speechmos onnxruntime librosa soundfile huggingface_hub
+venv/bin/pip install -q "numpy>=2,<2.3" matplotlib celluloid ptflops resampy tabulate speechmos onnxruntime librosa soundfile huggingface_hub omegaconf rich "torch==2.6.0" "torchaudio==2.6.0"
 if [ ! -d re_src/resemble_enhance ]; then
   rm -rf re_pkg re_src; venv/bin/pip download -q resemble-enhance==0.0.1 --no-deps -d re_pkg
   mkdir re_src && (cd re_src && python3 -m zipfile -e ../re_pkg/resemble_enhance-0.0.1-py3-none-any.whl .)
