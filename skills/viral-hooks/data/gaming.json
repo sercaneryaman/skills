@@ -1,0 +1,287 @@
+{
+ "niche": "Gaming",
+ "data_through": "2026-11-08",
+ "week": {
+  "basis": "all",
+  "hooks": 19,
+  "from": null,
+  "to": null,
+  "types": [
+   {
+    "type": "statement",
+    "share": 37
+   },
+   {
+    "type": "joke",
+    "share": 16
+   },
+   {
+    "type": "question",
+    "share": 16
+   },
+   {
+    "type": "stat",
+    "share": 16
+   },
+   {
+    "type": "pain",
+    "share": 5
+   },
+   {
+    "type": "before_after",
+    "share": 5
+   },
+   {
+    "type": "demo",
+    "share": 5
+   }
+  ],
+  "median_first_word_s": 0.12,
+  "median_cuts_per_10s": 2.4,
+  "takeaways": [
+   "Statement hooks lead: 37% of 19 hooks.",
+   "Half start talking within 0.1 s.",
+   "Median pace is 2.4 cuts per 10 s."
+  ]
+ },
+ "hooks": [
+  {
+   "text": "What? Who stole my carrots?",
+   "hook_type": "joke",
+   "why": "A character reacting to a missing item sets up a gag the viewer wants paid off.",
+   "first_word_s": 0.12,
+   "text_kind": "spoken",
+   "proof": "12.8M views",
+   "kind": "organic",
+   "platform": "youtube",
+   "source": "Minecraft",
+   "source_url": "https://www.youtube.com/shorts/5_tHneDEXfk",
+   "posted": "2026-07-21",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "A brush? What can I do with this?",
+   "hook_type": "joke",
+   "why": "Confusion over a plain item in a game sets up a reveal the viewer waits for.",
+   "first_word_s": 0.92,
+   "text_kind": "spoken",
+   "proof": "10.6M views",
+   "kind": "organic",
+   "platform": "youtube",
+   "source": "Minecraft",
+   "source_url": "https://www.youtube.com/shorts/CXM78YXieYo",
+   "posted": "2026-05-08",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "This is the biggest bounty I've ever seen on an animal, $47,000 for this one cougar, and I think we found him.",
+   "hook_type": "stat",
+   "why": "A large bounty figure and a found target make the stakes clear in one sentence.",
+   "first_word_s": 0.1,
+   "text_kind": "spoken",
+   "proof": "Ad running 243 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Hunting Sniper",
+   "source_url": "https://www.facebook.com/ads/library/?id=942060878682832",
+   "posted": "2026-03-02",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "When it’s finally our turn to see what’s causing all of the traffic 📍 Hollywood and Vine",
+   "hook_type": "joke",
+   "why": "A relatable wait in traffic, pinned to a real place, makes the gag easy to picture.",
+   "first_word_s": null,
+   "text_kind": "on_screen",
+   "proof": "709K views",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "Xbox",
+   "source_url": "https://www.instagram.com/reel/Dd43jdMvYmd/",
+   "posted": "2026-09-29",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "How long did it take you to make your cosplay?",
+   "hook_type": "question",
+   "why": "A question about build time asks fans to share their own effort, which invites a reply.",
+   "first_word_s": 0.1,
+   "text_kind": "spoken",
+   "proof": "453K views",
+   "kind": "organic",
+   "platform": "youtube",
+   "source": "Riot Games",
+   "source_url": "https://www.youtube.com/shorts/mvVfI8RcdJI",
+   "posted": "2026-04-07",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "10 years ago, we sunk a massive statue of Nautilus with 42,000 summoner names into the Great Barrier Reef off the coast of Queensland, Australia.",
+   "hook_type": "stat",
+   "why": "A specific head count and a bizarre stunt turn a reef project into a story worth following.",
+   "first_word_s": 0.08,
+   "text_kind": "spoken",
+   "proof": "440.1K views",
+   "kind": "organic",
+   "platform": "youtube",
+   "source": "Riot Games",
+   "source_url": "https://www.youtube.com/shorts/IBfxzeIS6j8",
+   "posted": "2026-06-12",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "The publishers of Survivor.io and Archero 2 have just released their new mobile game, and it's already number six in the world in the App...",
+   "hook_type": "stat",
+   "why": "A ranking number near the start gives a quick reason to believe the game deserves a look.",
+   "first_word_s": 0.04,
+   "text_kind": "spoken",
+   "proof": "Ad running 128 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Dicero",
+   "source_url": "https://www.facebook.com/ads/library/?id=1712958756565190",
+   "posted": "2026-06-25",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Have you ever seen a PAL style MMO on mobile?",
+   "hook_type": "question",
+   "why": "Asking whether the viewer has seen a niche genre invites a quick yes or no.",
+   "first_word_s": 0.1,
+   "text_kind": "spoken",
+   "proof": "Ad running 126 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Warrior's Path",
+   "source_url": "https://www.facebook.com/ads/library/?id=1516346122675654",
+   "posted": "2026-06-27",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "The purpose is to deceive and to detect deception.",
+   "hook_type": "statement",
+   "why": "The deception premise sets up strategic bluffing and makes viewers wonder who can be trusted.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "292.8K views",
+   "kind": "organic",
+   "platform": "youtube",
+   "source": "",
+   "source_url": "https://www.youtube.com/watch?v=LP80Jrf2xrk",
+   "posted": null,
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "POV: your friend when a girl joins the voice chat",
+   "hook_type": "pain",
+   "why": "The POV names a familiar social situation and invites viewers to recognize the joke.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "3.7K likes",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "",
+   "source_url": "https://www.instagram.com/reel/DfW6n83uBVo/",
+   "posted": "2026-11-05",
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "So I need to get a watermelon by combining the fruits.",
+   "hook_type": "statement",
+   "why": "A clear goal stated up front lets the viewer watch for whether the player gets there.",
+   "first_word_s": 0.14,
+   "text_kind": "spoken",
+   "proof": "Ad running 101 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Fruit Merge - Juicy Merge",
+   "source_url": "https://www.facebook.com/ads/library/?id=2053587071913579",
+   "posted": "2026-07-22",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Just a moment ago, I was a nobody, but guess what?",
+   "hook_type": "before_after",
+   "why": "A then and now framing plus a teaser makes the viewer wait for the change to show.",
+   "first_word_s": 0.06,
+   "text_kind": "spoken",
+   "proof": "Ad running 86 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Stellar Vow",
+   "source_url": "https://www.facebook.com/ads/library/?id=1370464194467308",
+   "posted": "2026-08-06",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Only people with really high IQs can solve puzzles like this.",
+   "hook_type": "statement",
+   "why": "A challenge that flatters high IQ viewers makes them test themselves against the puzzle.",
+   "first_word_s": 0.16,
+   "text_kind": "spoken",
+   "proof": "Ad running 78 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Meowdoku",
+   "source_url": "https://www.facebook.com/ads/library/?id=2349896592084679",
+   "posted": "2026-08-14",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "I think I just found my new mobile game obsession.",
+   "hook_type": "statement",
+   "why": "Sounding like a spontaneous reaction makes the discovery feel real, so viewers want to know what hooked the speaker.",
+   "first_word_s": 0.14,
+   "text_kind": "spoken",
+   "proof": "Ad running 72 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Whoa Adventure: Exp Boosted",
+   "source_url": "https://www.facebook.com/ads/library/?id=1066498449164883",
+   "posted": "2026-08-20",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "This is the most relaxing arrows puzzle game designed exclusively for arrows lovers.",
+   "hook_type": "demo",
+   "why": "It names the exact audience and the promise in one breath, so the right viewer knows at once.",
+   "first_word_s": 0.24,
+   "text_kind": "spoken",
+   "proof": "Ad running 72 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Fun Games For Free",
+   "source_url": "https://www.facebook.com/ads/library/?id=4526403270934617",
+   "posted": "2026-08-20",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Strike Freedom may be strong at the start, but it's not recommended for beginners to invest in.",
+   "hook_type": "statement",
+   "why": "Conceding a strength and then issuing a warning sets up a tradeoff players want explained.",
+   "first_word_s": 0.22,
+   "text_kind": "spoken",
+   "proof": "Ad running 65 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Mobile Armor:Storm",
+   "source_url": "https://www.facebook.com/ads/library/?id=1772357100580054",
+   "posted": "2026-08-27",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Play all your favorite PS2 games for free.",
+   "hook_type": "statement",
+   "why": "A free access promise aimed at a nostalgic group makes people stop and check it.",
+   "first_word_s": 0.12,
+   "text_kind": "spoken",
+   "proof": "Ad running 64 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "The sorting owl quiz",
+   "source_url": "https://www.facebook.com/ads/library/?id=1392737628951038",
+   "posted": "2026-08-28",
+   "date_seen": "2026-10-31"
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "niche": "Local services",
+ "data_through": "2026-11-08",
+ "week": {
+  "basis": "all",
+  "hooks": 21,
+  "from": null,
+  "to": null,
+  "types": [
+   {
+    "type": "statement",
+    "share": 48
+   },
+   {
+    "type": "pain",
+    "share": 33
+   },
+   {
+    "type": "joke",
+    "share": 5
+   },
+   {
+    "type": "question",
+    "share": 5
+   },
+   {
+    "type": "stat",
+    "share": 5
+   },
+   {
+    "type": "before_after",
+    "share": 5
+   }
+  ],
+  "median_first_word_s": 0.12,
+  "median_cuts_per_10s": 3.5,
+  "takeaways": [
+   "Statement hooks lead: 48% of 21 hooks.",
+   "Half start talking within 0.1 s.",
+   "Median pace is 3.5 cuts per 10 s."
+  ]
+ },
+ "hooks": [
+  {
+   "text": "Before getting my implants, um, my teeth weren't that good.",
+   "hook_type": "before_after",
+   "why": "A before picture in one sentence sets up the change, and the viewer wants to see the after.",
+   "first_word_s": 0.98,
+   "text_kind": "spoken",
+   "proof": "Ad running 534 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Mai Dental Care",
+   "source_url": "https://www.facebook.com/ads/library/?id=1229605215535066",
+   "posted": "2025-05-15",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Hey guys. Today we're gonna play a fun game where I am going to guess what Bhai has got me for Rakhi this year.",
+   "hook_type": "statement",
+   "why": "Turns a gift reveal into a guessing game, so the viewer waits to see the answer.",
+   "first_word_s": 0.04,
+   "text_kind": "spoken",
+   "proof": "21.3M views",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "Urban Company",
+   "source_url": "https://www.instagram.com/reel/DcV_KfEIkaH/",
+   "posted": "2026-08-22",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Are you considering dental implants for missing or damaged teeth, but finding the pricing in Des Moines to be outrageously high?",
+   "hook_type": "pain",
+   "why": "It names the price frustration and the local area together, so nearby shoppers recognize it.",
+   "first_word_s": 0.12,
+   "text_kind": "spoken",
+   "proof": "Ad running 456 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Greenfield Dental",
+   "source_url": "https://www.facebook.com/ads/library/?id=617993914289860",
+   "posted": "2025-08-01",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Look guys, we know you can do your own home repairs and maintenance, but just because you can doesn't mean you want to.",
+   "hook_type": "pain",
+   "why": "Admitting the viewer could do the job alone disarms the objection before the pitch starts.",
+   "first_word_s": 0.08,
+   "text_kind": "spoken",
+   "proof": "Ad running 384 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Elevate Homescriptions",
+   "source_url": "https://www.facebook.com/ads/library/?id=2608079829528341",
+   "posted": "2025-10-12",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "What day? When you have a sister, your stuff is never really your own.",
+   "hook_type": "pain",
+   "why": "A relatable complaint about sharing stuff with a sibling hooks anyone who has ever had things borrowed.",
+   "first_word_s": 0.48,
+   "text_kind": "spoken",
+   "proof": "7.1M views",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "Urban Company",
+   "source_url": "https://www.instagram.com/reel/DcTsitntQmo/",
+   "posted": "2026-08-21",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "We've been slowly upgrading our build-a-grade house, and next on the list is our guest bathroom.",
+   "hook_type": "statement",
+   "why": "Shows ongoing progress on a project, which suits followers but gives new viewers little reason to stay.",
+   "first_word_s": 0.1,
+   "text_kind": "spoken",
+   "proof": "5.6M views",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "Thumbtack",
+   "source_url": "https://www.instagram.com/reel/DbL2KByumtF/",
+   "posted": "2026-07-24",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Amazon pest control hacks. This intelligent gadget emits a high-powered frequency that repels all pests, including fleas, spiders, roaches, bugs, mosquitoes, ants, rats, bedbugs, and...",
+   "hook_type": "statement",
+   "why": "A tip label followed by a specific gadget claim promises a quick solution to a common pest problem.",
+   "first_word_s": 0.1,
+   "text_kind": "spoken",
+   "proof": "Ad running 199 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Life Tips From Us with Markable Creators",
+   "source_url": "https://www.facebook.com/ads/library/?id=2100748254041149",
+   "posted": "2026-04-15",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "One thing that I've learned about myself, especially as a now content creator, is that I would rather be in front of the camera than...",
+   "hook_type": "statement",
+   "why": "A confession about preferring the camera hooks through self awareness, though the cut off ending weakens the payoff.",
+   "first_word_s": 0.06,
+   "text_kind": "spoken",
+   "proof": "1.6M views",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "Thumbtack",
+   "source_url": "https://www.instagram.com/reel/DbJGln_tgyY/",
+   "posted": "2026-07-23",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "It's a super simple solution for unwanted pests, especially around this time of year.",
+   "hook_type": "statement",
+   "why": "A seasonal timing cue makes a general solution feel relevant now, though the promise stays loose.",
+   "first_word_s": 0.04,
+   "text_kind": "spoken",
+   "proof": "Ad running 149 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Ashleyjtoddblog with Pestie",
+   "source_url": "https://www.facebook.com/ads/library/?id=2223948728142345",
+   "posted": "2026-06-04",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Here's some things they don't tell you when you buy your first house.",
+   "hook_type": "statement",
+   "why": "An insider tips promise aimed at first time buyers lets the right viewers select themselves immediately.",
+   "first_word_s": 0.0,
+   "text_kind": "spoken",
+   "proof": "Ad running 149 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Pestie",
+   "source_url": "https://www.facebook.com/ads/library/?id=1711709846918453",
+   "posted": "2026-06-04",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "I just can't bring myself to spend $1,000 a year on something I could do myself, like pest control.",
+   "hook_type": "stat",
+   "why": "A yearly dollar figure next to a do it yourself choice makes the cost tradeoff feel immediate.",
+   "first_word_s": 0.12,
+   "text_kind": "spoken",
+   "proof": "Ad running 149 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Meetthemosers with Pestie",
+   "source_url": "https://www.facebook.com/ads/library/?id=1505993007676473",
+   "posted": "2026-06-04",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "If you see one roach, there are thousands more hiding.",
+   "hook_type": "pain",
+   "why": "A fear tied to one visible sign makes the viewer picture the worst before any pitch arrives.",
+   "first_word_s": 0.22,
+   "text_kind": "spoken",
+   "proof": "Ad running 149 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Pestie",
+   "source_url": "https://www.facebook.com/ads/library/?id=1011164318018186",
+   "posted": "2026-06-04",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "One of the most common things I hear after patients get implants like this is, \"I wish I did it sooner.\" As a dentist, I...",
+   "hook_type": "statement",
+   "why": "A regret patients share after treatment makes a viewer weigh their own waiting.",
+   "first_word_s": 0.2,
+   "text_kind": "spoken",
+   "proof": "Ad running 146 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Greenfield Dental",
+   "source_url": "https://www.facebook.com/ads/library/?id=861304293166766",
+   "posted": "2026-06-07",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "When the uber is 2 minutes away",
+   "hook_type": "joke",
+   "why": "A when meme about a ride arriving captures a small waiting moment people feel right away.",
+   "first_word_s": null,
+   "text_kind": "on_screen",
+   "proof": "614K views",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "Uber",
+   "source_url": "https://www.instagram.com/reel/DeAEGIapmij/",
+   "posted": "2026-10-02",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "This is why Americans choose Turkey for their dental treatments.",
+   "hook_type": "statement",
+   "why": "Promising a reason in the first breath gives the viewer a clear payoff to wait for.",
+   "first_word_s": 0.12,
+   "text_kind": "spoken",
+   "proof": "Ad running 132 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "DIS Levent International Clinic",
+   "source_url": "https://www.facebook.com/ads/library/?id=1022730263638228",
+   "posted": "2026-06-21",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Before you pay Grand Rapids or Lansing prices for dental implants, take a look at what Portland Dentistry in Portland, Michigan can offer you.",
+   "hook_type": "pain",
+   "why": "It ties the viewer's price worry to a nearby comparison, so the cost question feels answerable.",
+   "first_word_s": 0.2,
+   "text_kind": "spoken",
+   "proof": "Ad running 115 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Dr. Michael Mauren/ Portland Dentistry By Design",
+   "source_url": "https://www.facebook.com/ads/library/?id=1753547895800367",
+   "posted": "2026-07-08",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "When you get all on six, there's a decision most patients never hear about.",
+   "hook_type": "statement",
+   "why": "An unnamed decision most patients miss makes the viewer worry they missed it too.",
+   "first_word_s": 0.12,
+   "text_kind": "spoken",
+   "proof": "Ad running 105 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Natural Clinic Istanbul",
+   "source_url": "https://www.facebook.com/ads/library/?id=1707998423489043",
+   "posted": "2026-07-18",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "So what's the verdict? I am an autumn.",
+   "hook_type": "question",
+   "why": "A verdict question tied to a color season gives viewers a quick result to compare with their own.",
+   "first_word_s": 0.18,
+   "text_kind": "spoken",
+   "proof": "54.2K views",
+   "kind": "organic",
+   "platform": "tiktok",
+   "source": "Rover",
+   "source_url": "https://www.tiktok.com/@roverdotcom/video/7688436422339988749",
+   "posted": "2026-09-23",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Laundry is finally on an app.",
+   "hook_type": "statement",
+   "why": "Naming a chore people already dislike, then promising it is finally fixed, sets up the payoff fast.",
+   "first_word_s": 0.18,
+   "text_kind": "spoken",
+   "proof": "Ad running 65 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Skawsh",
+   "source_url": "https://www.facebook.com/ads/library/?id=2177943132782220",
+   "posted": "2026-08-27",
+   "date_seen": "2026-10-31"
+  }
+ ]
+}

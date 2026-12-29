@@ -1,0 +1,297 @@
+{
+ "niche": "Travel",
+ "data_through": "2026-11-08",
+ "week": {
+  "basis": "all",
+  "hooks": 23,
+  "from": null,
+  "to": null,
+  "types": [
+   {
+    "type": "question",
+    "share": 30
+   },
+   {
+    "type": "statement",
+    "share": 26
+   },
+   {
+    "type": "pain",
+    "share": 17
+   },
+   {
+    "type": "stat",
+    "share": 13
+   },
+   {
+    "type": "demo",
+    "share": 9
+   },
+   {
+    "type": "joke",
+    "share": 4
+   }
+  ],
+  "median_first_word_s": 0.14,
+  "median_cuts_per_10s": 2.9,
+  "takeaways": [
+   "Question hooks lead: 30% of 23 hooks.",
+   "Half start talking within 0.1 s.",
+   "Median pace is 2.9 cuts per 10 s."
+  ]
+ },
+ "hooks": [
+  {
+   "text": "Two weeks ago, I sent Airbnb my resume on a balloon instead of a regular online resume to try to get their attention, and it...",
+   "hook_type": "statement",
+   "why": "A specific stunt with a time stamp, so viewers want to know if the balloon got the job.",
+   "first_word_s": 0.08,
+   "text_kind": "spoken",
+   "proof": "1.1M views",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "Airbnb",
+   "source_url": "https://www.instagram.com/reel/Dez9fN2q-6i/",
+   "posted": "2026-10-22",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "What airbnb.org does sounds simple.",
+   "hook_type": "statement",
+   "why": "The 'sounds simple' setup invites viewers to expect a catch, so they stay for the reveal.",
+   "first_word_s": 0.22,
+   "text_kind": "spoken",
+   "proof": "784K views",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "Airbnb",
+   "source_url": "https://www.instagram.com/reel/DfGK8Fsp3Wr/",
+   "posted": "2026-10-29",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Marriott International is proud to announce the opening of our ten thousandth property, the JW Marriott Ranthambore Resort and Spa, located in one of the...",
+   "hook_type": "stat",
+   "why": "Leads with a milestone number, which gives viewers a specific stake they can grasp quickly.",
+   "first_word_s": 0.72,
+   "text_kind": "spoken",
+   "proof": "2K likes",
+   "kind": "organic",
+   "platform": "linkedin",
+   "source": "Marriott Bonvoy",
+   "source_url": "https://www.linkedin.com/feed/update/urn:li:activity:7470781891231662080/",
+   "posted": "2026-06-11",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "How do I go to booking.com?",
+   "hook_type": "question",
+   "why": "A how-to question names a real task, so anyone stuck on it keeps watching.",
+   "first_word_s": 0.1,
+   "text_kind": "spoken",
+   "proof": "219.6M views",
+   "kind": "organic",
+   "platform": "tiktok",
+   "source": "Booking.com",
+   "source_url": "https://www.tiktok.com/@bookingcom/video/7655723551340711200",
+   "posted": "2026-06-26",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Big dog, you ready for vacation?",
+   "hook_type": "question",
+   "why": "Calling the viewer out directly with a question makes them feel personally addressed.",
+   "first_word_s": 0.0,
+   "text_kind": "spoken",
+   "proof": "77.8M views",
+   "kind": "organic",
+   "platform": "tiktok",
+   "source": "Booking.com",
+   "source_url": "https://www.tiktok.com/@bookingcom/video/7653112667829226784",
+   "posted": "2026-06-19",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Do you want to experience a week like a professional padel player?",
+   "hook_type": "question",
+   "why": "A fantasy question about a week of play invites the viewer to picture themselves on court.",
+   "first_word_s": 0.14,
+   "text_kind": "spoken",
+   "proof": "Ad running 374 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "M3 Padel Academy",
+   "source_url": "https://www.facebook.com/ads/library/?id=24898426319848433",
+   "posted": "2025-10-22",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Where is your next destination?",
+   "hook_type": "question",
+   "why": "The direct travel question prompts viewers to imagine their next destination.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "69K likes",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "",
+   "source_url": "https://www.instagram.com/reel/C7mP6Wqi4BL/",
+   "posted": "2024-05-30",
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "I can travel all around the world because I get the best deals on hotels.",
+   "hook_type": "statement",
+   "why": "A claim about getting cheap travel makes frequent travelers ask how, so they keep watching.",
+   "first_word_s": 0.24,
+   "text_kind": "spoken",
+   "proof": "Top 31% click rate",
+   "kind": "paid_ad",
+   "platform": "tiktok",
+   "source": "Priceline: Hotel, Flight & Car",
+   "source_url": "https://ads.tiktok.com/business/creativecenter/topads/7391973942737190913",
+   "posted": null,
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "If you're traveling for the FIFA World Cup this year, don't stay in the same expensive city for the whole month.",
+   "hook_type": "pain",
+   "why": "A named trip and a costly mistake make World Cup travelers feel directly targeted.",
+   "first_word_s": 0.3,
+   "text_kind": "spoken",
+   "proof": "Ad running 191 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Otium",
+   "source_url": "https://www.facebook.com/ads/library/?id=2164275204362334",
+   "posted": "2026-04-23",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "This is how I check hotel prices before booking.",
+   "hook_type": "demo",
+   "why": "A process demo promise lets the viewer copy the exact steps they are about to see.",
+   "first_word_s": 0.04,
+   "text_kind": "spoken",
+   "proof": "Ad running 148 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Hotel Direct Search",
+   "source_url": "https://www.facebook.com/ads/library/?id=1749980312656621",
+   "posted": "2026-06-05",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "We were just three friends that had no expectations of where we would end up.",
+   "hook_type": "statement",
+   "why": "An origin story with low expectations sets up a payoff that feels earned.",
+   "first_word_s": 2.4,
+   "text_kind": "spoken",
+   "proof": "663.6K views",
+   "kind": "organic",
+   "platform": "youtube",
+   "source": "Marriott Bonvoy",
+   "source_url": "https://www.youtube.com/shorts/RXIEBs50ln8",
+   "posted": "2026-06-23",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "What if I don't pay?",
+   "hook_type": "question",
+   "why": "A hypothetical about not paying makes viewers picture the consequence in one short question.",
+   "first_word_s": 0.08,
+   "text_kind": "spoken",
+   "proof": "2.3M views",
+   "kind": "organic",
+   "platform": "tiktok",
+   "source": "Ryanair",
+   "source_url": "https://www.tiktok.com/@ryanair/video/7646059944411778326",
+   "posted": "2026-05-31",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "La, la, la. La, la, la Your bag is too big, sir.",
+   "hook_type": "joke",
+   "why": "A nonsense sing song intro cuts into a bag size complaint, a gag many travelers will recognize.",
+   "first_word_s": 0.08,
+   "text_kind": "spoken",
+   "proof": "466.7K views",
+   "kind": "organic",
+   "platform": "youtube",
+   "source": "Ryanair",
+   "source_url": "https://www.youtube.com/shorts/Xz93Jk7YWmo",
+   "posted": "2026-04-21",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Planning a trip to Hong Kong?",
+   "hook_type": "question",
+   "why": "Asking anyone planning that exact trip gives an immediate reason to answer yes.",
+   "first_word_s": 0.14,
+   "text_kind": "spoken",
+   "proof": "Ad running 130 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Hongkong Yatra",
+   "source_url": "https://www.facebook.com/ads/library/?id=2139393480251424",
+   "posted": "2026-06-23",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "If you're a timeshare owner and you thought you were stuck with it forever, then you need to watch this.",
+   "hook_type": "pain",
+   "why": "It names a trapped feeling the owner already has, then promises a way out.",
+   "first_word_s": 0.14,
+   "text_kind": "spoken",
+   "proof": "Ad running 115 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Wesley Financial Group LLC",
+   "source_url": "https://www.facebook.com/ads/library/?id=1584500870013474",
+   "posted": "2026-07-08",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "If you own an Airbnb or a vacation rental and you're not working with Luxury Lodging, you're probably leaving thousands of dollars on the table...",
+   "hook_type": "pain",
+   "why": "It names a loss owners probably have and ties it to a dollar figure they would feel.",
+   "first_word_s": 0.36,
+   "text_kind": "spoken",
+   "proof": "Ad running 106 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "Luxury Lodging Host",
+   "source_url": "https://www.facebook.com/ads/library/?id=1203018855304338",
+   "posted": "2026-07-17",
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "I hate the beach, but I stand in California with my toes in the sand.",
+   "hook_type": "statement",
+   "why": "An unexpected admission of dislike sets up a reversal, which makes the viewer ask why.",
+   "first_word_s": 0.8,
+   "text_kind": "spoken",
+   "proof": "Top 9% click rate",
+   "kind": "paid_ad",
+   "platform": "tiktok",
+   "source": "Wow",
+   "source_url": "https://ads.tiktok.com/business/creativecenter/topads/7255617888169639937",
+   "posted": null,
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Don't book a hotel room until you see what I'm about to show you.",
+   "hook_type": "pain",
+   "why": "A warning not to book blind creates a small risk the viewer wants to avoid.",
+   "first_word_s": 0.04,
+   "text_kind": "spoken",
+   "proof": "Ad running 75 days",
+   "kind": "paid_ad",
+   "platform": "meta",
+   "source": "HotelFusion",
+   "source_url": "https://www.facebook.com/ads/library/?id=1047688854574609",
+   "posted": "2026-08-17",
+   "date_seen": "2026-10-31"
+  }
+ ]
+}

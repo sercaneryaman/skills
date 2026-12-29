@@ -1,0 +1,246 @@
+{
+ "niche": "Comedy and entertainment",
+ "data_through": "2026-11-08",
+ "week": {
+  "basis": "all",
+  "hooks": 15,
+  "from": null,
+  "to": null,
+  "types": [
+   {
+    "type": "statement",
+    "share": 60
+   },
+   {
+    "type": "joke",
+    "share": 20
+   },
+   {
+    "type": "pain",
+    "share": 13
+   },
+   {
+    "type": "question",
+    "share": 7
+   }
+  ],
+  "median_first_word_s": null,
+  "median_cuts_per_10s": 4.4,
+  "takeaways": [
+   "Statement hooks lead: 60% of 15 hooks.",
+   "Median pace is 4.4 cuts per 10 s."
+  ]
+ },
+ "hooks": [
+  {
+   "text": "I've been sleepwalking through my life for years.",
+   "hook_type": "statement",
+   "why": "The vulnerable realization suggests a major personal transformation and raises curiosity about what changed.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "12.1K likes",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "",
+   "source_url": "https://www.instagram.com/reel/DfXaYK2zKNq/",
+   "posted": "2026-11-05",
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "WHEN YOU’RE ABOUT TO SWING BACK BUT REMEMBER THEIR JUST A BABY 🤣",
+   "hook_type": "joke",
+   "why": "It names a relatable moment of parental frustration and invites viewers to recognize themselves in it.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "3.9M likes",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "",
+   "source_url": "https://www.instagram.com/reel/C-6Z2y6u28G/",
+   "posted": "2024-08-21",
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "pov: you try showing your friend a funny video",
+   "hook_type": "joke",
+   "why": "The POV setup calls out a relatable social situation that viewers can instantly recognize.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "3.6M likes",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "",
+   "source_url": "https://www.instagram.com/reel/C-vZX3Py79Z/",
+   "posted": "2024-08-16",
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "I don't want to be judgmental because I'm not a parent, but...",
+   "hook_type": "pain",
+   "why": "The opening directly addresses parents and signals that their approach is about to be questioned.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "151.9K likes",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "",
+   "source_url": "https://www.instagram.com/reel/DbmQbr1v1z0/",
+   "posted": "2026-08-04",
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "THE VIPS HAVE ENTERED THE GAME",
+   "hook_type": "statement",
+   "why": "The emphatic announcement promises a major escalation in the game.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "145.8K likes",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "",
+   "source_url": "https://www.instagram.com/reel/DVbt6J_EVcp/",
+   "posted": "2026-03-03",
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "Do you have no idea how to talk to children?",
+   "hook_type": "question",
+   "why": "A blunt question targets an awkward situation many adults recognize.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "11.6M views",
+   "kind": "organic",
+   "platform": "youtube",
+   "source": "",
+   "source_url": "https://www.youtube.com/watch?v=qsEsgp3H7CU",
+   "posted": null,
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "I am not and will never be a gentle parent.",
+   "hook_type": "statement",
+   "why": "The blunt declaration immediately establishes a provocative stance and promises a strong personality.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "98.1K likes",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "",
+   "source_url": "https://www.instagram.com/reel/Dcyv-eaJpWI/",
+   "posted": "2026-09-02",
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "We gave you the choice for who would get a second chance.",
+   "hook_type": "statement",
+   "why": "The second-chance choice immediately frames a high-stakes decision.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "97.9K likes",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "",
+   "source_url": "https://www.instagram.com/reel/DRdV3_Ljy9V/",
+   "posted": "2025-11-24",
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "Guys, I'm about to pitch to my parents for my first phone.",
+   "hook_type": "joke",
+   "why": "A skit premise about pitching parents for a first phone sets up a relatable standoff.",
+   "first_word_s": 0.84,
+   "text_kind": "spoken",
+   "proof": "Top 37% click rate",
+   "kind": "paid_ad",
+   "platform": "tiktok",
+   "source": "",
+   "source_url": "https://ads.tiktok.com/business/creativecenter/topads/7540246525210984455",
+   "posted": null,
+   "date_seen": "2026-10-31"
+  },
+  {
+   "text": "Attention, players. Welcome to your final game.",
+   "hook_type": "statement",
+   "why": "The direct final-game announcement establishes immediate tension and raises the stakes.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "11.1K likes",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "",
+   "source_url": "https://www.instagram.com/reel/DRPcplbgOn4/",
+   "posted": "2025-11-19",
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "Please don't make someone fall in love with you...",
+   "hook_type": "statement",
+   "why": "The urgent emotional plea raises relationship stakes and makes viewers want to hear its reasoning.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "8.1K likes",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "",
+   "source_url": "https://www.instagram.com/reel/DYxkpV1zvAa/",
+   "posted": "2026-05-25",
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "We know Matt Reeves did deliver the script.",
+   "hook_type": "statement",
+   "why": "The specific claim about the script raises an immediate question about the film’s status.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "431.2K views",
+   "kind": "organic",
+   "platform": "youtube",
+   "source": "",
+   "source_url": "https://www.youtube.com/watch?v=sqYIIVCmh5o",
+   "posted": null,
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "I'm in New York City with Andrew Panay, and we're gonna ask him some this or that questions.",
+   "hook_type": "statement",
+   "why": "The fast-moving NYC greeting drops viewers directly into the street interview scene.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "1.6K likes",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "",
+   "source_url": "https://www.instagram.com/reel/DZgDKYKSTd1/",
+   "posted": "2026-06-12",
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "Parenting Habits That Will Change Everything",
+   "hook_type": "statement",
+   "why": "It promises parenting habits with a major positive impact.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "958 likes",
+   "kind": "organic",
+   "platform": "instagram",
+   "source": "",
+   "source_url": "https://www.instagram.com/reel/DZKnTqpJwX6/",
+   "posted": "2026-06-04",
+   "date_seen": "2026-11-12"
+  },
+  {
+   "text": "pov: you said no to giving your child money so she...",
+   "hook_type": "pain",
+   "why": "It speaks directly to a parent and withholds what happens after the refusal.",
+   "first_word_s": null,
+   "text_kind": null,
+   "proof": "18.7K views",
+   "kind": "organic",
+   "platform": "youtube",
+   "source": "",
+   "source_url": "https://www.youtube.com/watch?v=KwHmfyHTxAg",
+   "posted": null,
+   "date_seen": "2026-11-12"
+  }
+ ]
+}

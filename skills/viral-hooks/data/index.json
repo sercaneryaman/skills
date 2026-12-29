@@ -1,0 +1,717 @@
+{
+ "version": 1,
+ "built": "2026-11-29",
+ "data_through": "2026-11-08",
+ "stale": true,
+ "window": {
+  "days": 28,
+  "from": "2026-10-12",
+  "to": "2026-11-08"
+ },
+ "total_hooks": 694,
+ "skill_url": null,
+ "types": {
+  "statement": "Statement",
+  "question": "Question",
+  "stat": "Stat",
+  "demo": "Demo",
+  "pain": "Pain point",
+  "before_after": "Before and after",
+  "joke": "Joke",
+  "other": "Other"
+ },
+ "niches": [
+  {
+   "id": "gaming",
+   "label": "Gaming",
+   "total": 19,
+   "week": {
+    "basis": "all",
+    "hooks": 19,
+    "from": null,
+    "to": null,
+    "types": [
+     {
+      "type": "statement",
+      "share": 37
+     },
+     {
+      "type": "joke",
+      "share": 16
+     },
+     {
+      "type": "question",
+      "share": 16
+     },
+     {
+      "type": "stat",
+      "share": 16
+     },
+     {
+      "type": "pain",
+      "share": 5
+     },
+     {
+      "type": "before_after",
+      "share": 5
+     },
+     {
+      "type": "demo",
+      "share": 5
+     }
+    ],
+    "median_first_word_s": 0.12,
+    "median_cuts_per_10s": 2.4,
+    "takeaways": [
+     "Statement hooks lead: 37% of 19 hooks.",
+     "Half start talking within 0.1 s.",
+     "Median pace is 2.4 cuts per 10 s."
+    ]
+   },
+   "file": "gaming.json"
+  },
+  {
+   "id": "creators",
+   "label": "Creators and editors",
+   "total": 116,
+   "week": {
+    "basis": "window",
+    "hooks": 15,
+    "from": "2026-10-12",
+    "to": "2026-11-08",
+    "types": [
+     {
+      "type": "statement",
+      "share": 73
+     },
+     {
+      "type": "stat",
+      "share": 13
+     },
+     {
+      "type": "pain",
+      "share": 7
+     },
+     {
+      "type": "before_after",
+      "share": 7
+     }
+    ],
+    "median_first_word_s": null,
+    "median_cuts_per_10s": 2.2,
+    "takeaways": [
+     "Statement hooks lead: 73% of 15 hooks.",
+     "Median pace is 2.2 cuts per 10 s."
+    ]
+   },
+   "file": "creators.json"
+  },
+  {
+   "id": "saas_tech",
+   "label": "SaaS and tech",
+   "total": 122,
+   "week": {
+    "basis": "window",
+    "hooks": 15,
+    "from": "2026-10-12",
+    "to": "2026-11-08",
+    "types": [
+     {
+      "type": "stat",
+      "share": 47
+     },
+     {
+      "type": "statement",
+      "share": 27
+     },
+     {
+      "type": "question",
+      "share": 13
+     },
+     {
+      "type": "pain",
+      "share": 7
+     },
+     {
+      "type": "demo",
+      "share": 7
+     }
+    ],
+    "median_first_word_s": null,
+    "median_cuts_per_10s": 3.7,
+    "takeaways": [
+     "Stat hooks lead: 47% of 15 hooks.",
+     "Median pace is 3.7 cuts per 10 s."
+    ]
+   },
+   "file": "saas_tech.json"
+  },
+  {
+   "id": "business",
+   "label": "Business and marketing",
+   "total": 30,
+   "week": {
+    "basis": "all",
+    "hooks": 30,
+    "from": null,
+    "to": null,
+    "types": [
+     {
+      "type": "question",
+      "share": 37
+     },
+     {
+      "type": "statement",
+      "share": 30
+     },
+     {
+      "type": "stat",
+      "share": 27
+     },
+     {
+      "type": "joke",
+      "share": 3
+     },
+     {
+      "type": "pain",
+      "share": 3
+     }
+    ],
+    "median_first_word_s": 0.13,
+    "median_cuts_per_10s": 3.1,
+    "takeaways": [
+     "Question hooks lead: 37% of 30 hooks.",
+     "Half start talking within 0.1 s.",
+     "Median pace is 3.1 cuts per 10 s."
+    ]
+   },
+   "file": "business.json"
+  },
+  {
+   "id": "finance",
+   "label": "Finance",
+   "total": 50,
+   "week": {
+    "basis": "all",
+    "hooks": 50,
+    "from": null,
+    "to": null,
+    "types": [
+     {
+      "type": "statement",
+      "share": 34
+     },
+     {
+      "type": "question",
+      "share": 22
+     },
+     {
+      "type": "pain",
+      "share": 18
+     },
+     {
+      "type": "stat",
+      "share": 12
+     },
+     {
+      "type": "demo",
+      "share": 6
+     },
+     {
+      "type": "before_after",
+      "share": 6
+     },
+     {
+      "type": "joke",
+      "share": 2
+     }
+    ],
+    "median_first_word_s": 0.18,
+    "median_cuts_per_10s": 1.9,
+    "takeaways": [
+     "Statement hooks lead: 34% of 50 hooks.",
+     "Half start talking within 0.2 s.",
+     "Median pace is 1.9 cuts per 10 s."
+    ]
+   },
+   "file": "finance.json"
+  },
+  {
+   "id": "fitness",
+   "label": "Fitness and health",
+   "total": 32,
+   "week": {
+    "basis": "all",
+    "hooks": 32,
+    "from": null,
+    "to": null,
+    "types": [
+     {
+      "type": "statement",
+      "share": 62
+     },
+     {
+      "type": "question",
+      "share": 16
+     },
+     {
+      "type": "pain",
+      "share": 9
+     },
+     {
+      "type": "stat",
+      "share": 6
+     },
+     {
+      "type": "demo",
+      "share": 3
+     },
+     {
+      "type": "joke",
+      "share": 3
+     }
+    ],
+    "median_first_word_s": 0.09,
+    "median_cuts_per_10s": 2.9,
+    "takeaways": [
+     "Statement hooks lead: 62% of 32 hooks.",
+     "Half start talking within 0.1 s.",
+     "Median pace is 2.9 cuts per 10 s."
+    ]
+   },
+   "file": "fitness.json"
+  },
+  {
+   "id": "food",
+   "label": "Food",
+   "total": 22,
+   "week": {
+    "basis": "all",
+    "hooks": 22,
+    "from": null,
+    "to": null,
+    "types": [
+     {
+      "type": "statement",
+      "share": 32
+     },
+     {
+      "type": "joke",
+      "share": 23
+     },
+     {
+      "type": "question",
+      "share": 18
+     },
+     {
+      "type": "demo",
+      "share": 14
+     },
+     {
+      "type": "pain",
+      "share": 9
+     },
+     {
+      "type": "before_after",
+      "share": 5
+     }
+    ],
+    "median_first_word_s": 0.2,
+    "median_cuts_per_10s": 3.7,
+    "takeaways": [
+     "Statement hooks lead: 32% of 22 hooks.",
+     "Half start talking within 0.2 s.",
+     "Median pace is 3.7 cuts per 10 s."
+    ]
+   },
+   "file": "food.json"
+  },
+  {
+   "id": "beauty",
+   "label": "Beauty",
+   "total": 44,
+   "week": {
+    "basis": "all",
+    "hooks": 44,
+    "from": null,
+    "to": null,
+    "types": [
+     {
+      "type": "statement",
+      "share": 36
+     },
+     {
+      "type": "pain",
+      "share": 25
+     },
+     {
+      "type": "demo",
+      "share": 16
+     },
+     {
+      "type": "before_after",
+      "share": 9
+     },
+     {
+      "type": "joke",
+      "share": 5
+     },
+     {
+      "type": "stat",
+      "share": 5
+     },
+     {
+      "type": "question",
+      "share": 5
+     }
+    ],
+    "median_first_word_s": 0.16,
+    "median_cuts_per_10s": 3.3,
+    "takeaways": [
+     "Statement hooks lead: 36% of 44 hooks.",
+     "Half start talking within 0.2 s.",
+     "Median pace is 3.3 cuts per 10 s."
+    ]
+   },
+   "file": "beauty.json"
+  },
+  {
+   "id": "education",
+   "label": "Education",
+   "total": 38,
+   "week": {
+    "basis": "all",
+    "hooks": 38,
+    "from": null,
+    "to": null,
+    "types": [
+     {
+      "type": "statement",
+      "share": 42
+     },
+     {
+      "type": "question",
+      "share": 26
+     },
+     {
+      "type": "pain",
+      "share": 13
+     },
+     {
+      "type": "stat",
+      "share": 11
+     },
+     {
+      "type": "demo",
+      "share": 8
+     }
+    ],
+    "median_first_word_s": 0.2,
+    "median_cuts_per_10s": 1.8,
+    "takeaways": [
+     "Statement hooks lead: 42% of 38 hooks.",
+     "Half start talking within 0.2 s.",
+     "Median pace is 1.8 cuts per 10 s."
+    ]
+   },
+   "file": "education.json"
+  },
+  {
+   "id": "travel",
+   "label": "Travel",
+   "total": 23,
+   "week": {
+    "basis": "all",
+    "hooks": 23,
+    "from": null,
+    "to": null,
+    "types": [
+     {
+      "type": "question",
+      "share": 30
+     },
+     {
+      "type": "statement",
+      "share": 26
+     },
+     {
+      "type": "pain",
+      "share": 17
+     },
+     {
+      "type": "stat",
+      "share": 13
+     },
+     {
+      "type": "demo",
+      "share": 9
+     },
+     {
+      "type": "joke",
+      "share": 4
+     }
+    ],
+    "median_first_word_s": 0.14,
+    "median_cuts_per_10s": 2.9,
+    "takeaways": [
+     "Question hooks lead: 30% of 23 hooks.",
+     "Half start talking within 0.1 s.",
+     "Median pace is 2.9 cuts per 10 s."
+    ]
+   },
+   "file": "travel.json"
+  },
+  {
+   "id": "real_estate",
+   "label": "Real estate and home",
+   "total": 36,
+   "week": {
+    "basis": "all",
+    "hooks": 36,
+    "from": null,
+    "to": null,
+    "types": [
+     {
+      "type": "statement",
+      "share": 36
+     },
+     {
+      "type": "question",
+      "share": 22
+     },
+     {
+      "type": "stat",
+      "share": 19
+     },
+     {
+      "type": "pain",
+      "share": 14
+     },
+     {
+      "type": "joke",
+      "share": 6
+     },
+     {
+      "type": "before_after",
+      "share": 3
+     }
+    ],
+    "median_first_word_s": 0.24,
+    "median_cuts_per_10s": 2.1,
+    "takeaways": [
+     "Statement hooks lead: 36% of 36 hooks.",
+     "Half start talking within 0.2 s.",
+     "Median pace is 2.1 cuts per 10 s."
+    ]
+   },
+   "file": "real_estate.json"
+  },
+  {
+   "id": "fashion",
+   "label": "Fashion and ecommerce",
+   "total": 20,
+   "week": {
+    "basis": "all",
+    "hooks": 20,
+    "from": null,
+    "to": null,
+    "types": [
+     {
+      "type": "statement",
+      "share": 60
+     },
+     {
+      "type": "question",
+      "share": 20
+     },
+     {
+      "type": "pain",
+      "share": 10
+     },
+     {
+      "type": "demo",
+      "share": 10
+     }
+    ],
+    "median_first_word_s": 0.14,
+    "median_cuts_per_10s": 4.0,
+    "takeaways": [
+     "Statement hooks lead: 60% of 20 hooks.",
+     "Half start talking within 0.1 s.",
+     "Median pace is 4.0 cuts per 10 s."
+    ]
+   },
+   "file": "fashion.json"
+  },
+  {
+   "id": "apps",
+   "label": "Consumer apps",
+   "total": 42,
+   "week": {
+    "basis": "all",
+    "hooks": 42,
+    "from": null,
+    "to": null,
+    "types": [
+     {
+      "type": "statement",
+      "share": 33
+     },
+     {
+      "type": "question",
+      "share": 29
+     },
+     {
+      "type": "pain",
+      "share": 12
+     },
+     {
+      "type": "joke",
+      "share": 10
+     },
+     {
+      "type": "demo",
+      "share": 7
+     },
+     {
+      "type": "stat",
+      "share": 7
+     },
+     {
+      "type": "before_after",
+      "share": 2
+     }
+    ],
+    "median_first_word_s": 0.2,
+    "median_cuts_per_10s": 2.2,
+    "takeaways": [
+     "Statement hooks lead: 33% of 42 hooks.",
+     "Half start talking within 0.2 s.",
+     "Median pace is 2.2 cuts per 10 s."
+    ]
+   },
+   "file": "apps.json"
+  },
+  {
+   "id": "local_services",
+   "label": "Local services",
+   "total": 21,
+   "week": {
+    "basis": "all",
+    "hooks": 21,
+    "from": null,
+    "to": null,
+    "types": [
+     {
+      "type": "statement",
+      "share": 48
+     },
+     {
+      "type": "pain",
+      "share": 33
+     },
+     {
+      "type": "joke",
+      "share": 5
+     },
+     {
+      "type": "question",
+      "share": 5
+     },
+     {
+      "type": "stat",
+      "share": 5
+     },
+     {
+      "type": "before_after",
+      "share": 5
+     }
+    ],
+    "median_first_word_s": 0.12,
+    "median_cuts_per_10s": 3.5,
+    "takeaways": [
+     "Statement hooks lead: 48% of 21 hooks.",
+     "Half start talking within 0.1 s.",
+     "Median pace is 3.5 cuts per 10 s."
+    ]
+   },
+   "file": "local_services.json"
+  },
+  {
+   "id": "motivation",
+   "label": "Motivation and mindset",
+   "total": 30,
+   "week": {
+    "basis": "all",
+    "hooks": 30,
+    "from": null,
+    "to": null,
+    "types": [
+     {
+      "type": "statement",
+      "share": 70
+     },
+     {
+      "type": "question",
+      "share": 17
+     },
+     {
+      "type": "stat",
+      "share": 7
+     },
+     {
+      "type": "before_after",
+      "share": 3
+     },
+     {
+      "type": "pain",
+      "share": 3
+     }
+    ],
+    "median_first_word_s": null,
+    "median_cuts_per_10s": 6.0,
+    "takeaways": [
+     "Statement hooks lead: 70% of 30 hooks.",
+     "Median pace is 6.0 cuts per 10 s."
+    ]
+   },
+   "file": "motivation.json"
+  },
+  {
+   "id": "comedy",
+   "label": "Comedy and entertainment",
+   "total": 15,
+   "week": {
+    "basis": "all",
+    "hooks": 15,
+    "from": null,
+    "to": null,
+    "types": [
+     {
+      "type": "statement",
+      "share": 60
+     },
+     {
+      "type": "joke",
+      "share": 20
+     },
+     {
+      "type": "pain",
+      "share": 13
+     },
+     {
+      "type": "question",
+      "share": 7
+     }
+    ],
+    "median_first_word_s": null,
+    "median_cuts_per_10s": 4.4,
+    "takeaways": [
+     "Statement hooks lead: 60% of 15 hooks.",
+     "Median pace is 4.4 cuts per 10 s."
+    ]
+   },
+   "file": "comedy.json"
+  }
+ ]
+}
